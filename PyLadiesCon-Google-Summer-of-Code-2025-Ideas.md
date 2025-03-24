@@ -66,9 +66,9 @@ For working with Git, and GitHub, we recommend using [GitHub CLI](https://cli.gi
 
 ## Start the Sponsorship portal
 
-### Difficulty
-
-Easy
+**Difficulty**: Easy
+**Length**: 40 hours
+**Skills**: Python, Django
 
 ### Details
 
@@ -83,11 +83,42 @@ sponsorship tier, and they can also provide information and upload assets (compa
 
 Start the new app using django's `startapp` command. Create the Django models representing the Sponsorship Profile and Sponsorship Tiers. (see similar [Volunteer Profile](https://github.com/pyladies/pyladiescon-portal/blob/main/volunteer/models.py#L68) model).
 
+## Write up email templates
+
+**Difficulty**: Easy
+**Length**: 40 hours
+**Skills**: Python, Django, Docs
+
+### Details
+
+Write email templates to be sent at various stages of the conference.
+Write emails in both html and plain text format.
+Make use of the Jinja templating when writing email.
+
+[List of issues](https://github.com/pyladies/pyladiescon-portal/issues?q=is%3Aissue%20state%3Aopen%20label%3Adocs)
+
+## Frontend/Website styling Improvements
+
+**Difficulty**: Easy
+**Length**: 40 hours
+**Skills**: Python, Django, HTML, CSS
+
+### Details
+
+We are using basic Bootstrap Theme. It would be great to customize the theme using PyLadiesCon colors and branding.
+
+We are using the built-in templates from django-allauth. It would be great to customize the templates and create a better login/logout workflow.
+
+Currently the error message from django-allauth is quite plain (looks like regular text instead of an error message). It would be great to style the page and error messages.
+
+[List of issues](https://github.com/pyladies/pyladiescon-portal/issues?q=is%3Aissue%20state%3Aopen%20label%3Astyle%2Ffrontend)
+
+
 ## Add more functionalities to the Sponsorship Portal
 
-### Difficulty
-
-Medium
+**Difficulty**: Medium
+**Length**: 90 hours
+**Skills**: Python, Django
 
 ### Depends on
 
@@ -103,27 +134,12 @@ Provide an overview of our sponsorship progress, such as whether a contract was 
 
 [List of issues](https://github.com/pyladies/pyladiescon-portal/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22sponsorship%20portal%22)
 
-## Frontend/Website styling Improvements
-
-### Difficulty
-
-Easy
-
-### Details
-
-We are using basic Bootstrap Theme. It would be great to customize the theme using PyLadiesCon colors and branding.
-
-We are using the built-in templates from django-allauth. It would be great to customize the templates and create a better login/logout workflow.
-
-Currently the error message from django-allauth is quite plain (looks like regular text instead of an error message). It would be great to style the page and error messages.
-
-[List of issues](https://github.com/pyladies/pyladiescon-portal/issues?q=is%3Aissue%20state%3Aopen%20label%3Astyle%2Ffrontend)
 
 ## Create a Public Dashboard
 
-### Difficulty 
-
-Medium
+**Difficulty**: Medium
+**Length**: 90 hours
+**Skills**: Python, Django
 
 ### Details
 
@@ -136,9 +152,9 @@ This page should be publicly available without needing to login.
 
 ## Create Dashboard for various teams
 
-### Difficulty
-
-Hard
+**Difficulty**: Hard
+**Length**: 350 hours
+**Skills**: Python, Django
 
 ### Details
 
@@ -150,16 +166,3 @@ Provide access to the dashboard only if they are a part of the team.
 
 [List of issues](https://github.com/pyladies/pyladiescon-portal/issues?q=is%3Aissue%20state%3Aopen%20label%3Adashboard)
 
-## Write up email templates
-
-### Difficulty
-
-Easy
-
-### Details
-
-Write email templates to be sent at various stages of the conference.
-Write emails in both html and plain text format.
-Make use of the Jinja templating when writing email.
-
-[List of issues](https://github.com/pyladies/pyladiescon-portal/issues?q=is%3Aissue%20state%3Aopen%20label%3Adocs)
