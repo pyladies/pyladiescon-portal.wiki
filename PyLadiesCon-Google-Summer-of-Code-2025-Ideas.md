@@ -67,7 +67,9 @@ For working with Git, and GitHub, we recommend using [GitHub CLI](https://cli.gi
 ## Start the Sponsorship portal
 
 **Difficulty**: Easy
+
 **Length**: 40 hours
+
 **Skills**: Python, Django
 
 ### Details
@@ -86,7 +88,9 @@ Start the new app using django's `startapp` command. Create the Django models re
 ## Write up email templates
 
 **Difficulty**: Easy
+
 **Length**: 40 hours
+
 **Skills**: Python, Django, Docs
 
 ### Details
@@ -100,7 +104,9 @@ Make use of the Jinja templating when writing email.
 ## Frontend/Website styling Improvements
 
 **Difficulty**: Easy
+
 **Length**: 40 hours
+
 **Skills**: Python, Django, HTML, CSS
 
 ### Details
@@ -117,7 +123,9 @@ Currently the error message from django-allauth is quite plain (looks like regul
 ## Add more functionalities to the Sponsorship Portal
 
 **Difficulty**: Medium
+
 **Length**: 90 hours
+
 **Skills**: Python, Django
 
 ### Depends on
@@ -138,7 +146,9 @@ Provide an overview of our sponsorship progress, such as whether a contract was 
 ## Create a Public Dashboard
 
 **Difficulty**: Medium
+
 **Length**: 90 hours
+
 **Skills**: Python, Django
 
 ### Details
@@ -153,7 +163,9 @@ This page should be publicly available without needing to login.
 ## Create Dashboard for various teams
 
 **Difficulty**: Hard
+
 **Length**: 350 hours
+
 **Skills**: Python, Django
 
 ### Details
