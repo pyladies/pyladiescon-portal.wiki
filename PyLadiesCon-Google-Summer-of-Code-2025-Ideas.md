@@ -48,7 +48,7 @@ For working with Git, and GitHub, we recommend using [GitHub CLI](https://cli.gi
 
 - Check the [local dev setup guide](https://github.com/pyladies/pyladiescon-portal?tab=readme-ov-file#local-dev-setup) in our project's readme.
 
-- Join us on [Discord](https://discord.gg/2fUN4ddVfP), and let us know that you're a GSoC contributor.
+- Join us on [Discord](https://discord.gg/2fUN4ddVfP) and `#portal_dev` channel, and let us know that you're a GSoC contributor. 
 
 # Writing your GSoC application
 
